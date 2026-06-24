@@ -1,0 +1,6 @@
+{
+  "name": "Triveni Terrace Café",
+  "description": "A cinematic, 3D-atmospheric heritage website for Delhi's beloved art café inside Triveni Kala Sangam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
